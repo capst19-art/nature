@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Modern Portfolio Website</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+      <!-- NAVBAR -->
+      <nav style="background: rgba(69, 105, 69, 0.85); border-bottom: 1px solid #8FBC8F;">
+            <div class="logo" style="color:#d9e2d7;">MyPortfolio</div>
+            <ul>
+                  <li><a href="#home" class="active" style="color:#ebeee7;">Home</a></li>
+                  <li><a href="#work" style="color:#d6d8d3;">Work</a></li>
+                  <li><a href="#about" style="color:#f2f5ec;">About</a></li>
+            </ul>
+      </nav>
+
+      <!-- HOME -->
+<section id="home" style="position: relative; overflow: hidden; background: #E8F5E9;">
+    
+    <div class="home-container fade-in" style="display:flex; align-items:center; justify-content:space-between; gap:400px; flex-wrap:wrap; position: relative; z-index: 1;">
+        
+        <div class="left" style="flex:1; max-width:720px; text-align:left;">
+            <h1 style="color:#2E8B57; text-shadow: 0 0 4px #A3C1AD;">
+                Hello, I'm <span style="color:#556B2F;">Bryan Lumangaya</span>
+            </h1>
+            <p style="color:#4F7942; opacity: 0.9;">
+                A beginner developer who loves building backend systems, IoT projects, and clean user experiences.
+            </p>
+            <a class="btn" href="#work" style="background:#8FBC8F; color:#fff; box-shadow: 0 0 10px #A3C1AD;">
+                See My Work
+            </a>
+            
+            <!-- Contact Me Section -->
+            <div class="contact-me">
+                <div class="soc-med">
+                    <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub" style="color:#556B2F; box-shadow:0 0 10px rgba(143,188,143,0.2);">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn" style="color:#556B2F;">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter" style="color:#6B8E23;">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://facebook.com/yourusername" target="_blank" aria-label="Facebook" style="color:#556B2F;">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="right" style="flex:1; min-width:260px; display:flex; justify-content:center;">
+            <div class="owner-img-wrapper">
+                <img src="/assets/image.jpg" class="owner-img" style="box-shadow: 0 0 20px #A3C1AD;">
+            </div>
+        </div>                  
+    </div>
+</section>
+
+      <!-- WORK --><!-- WORK -->
+      <section id="work" style="background: #F0FFF0;">
+          <h1 class="work-title" style="color:#2E8B57;">My Work</h1>
+          <div class="fade-in" style="width:100%">
+                <div class="work-grid" style="margin-top:20px;">
+                      <div class="card" style="border-color:#8FBC8F;">
+                            <h3 style="color:#556B2F;">IoT Moving Trashcan</h3>
+                            <p style="color:#6B8E23;">A trash bin that moves to catch misthrown trash using sensors.</p>
+                      </div>
+      
+                      <div class="card" style="border-color:#8FBC8F;">
+                            <h3 style="color:#556B2F;">Boarding House System</h3>
+                            <p style="color:#6B8E23;">A full web system for handling tenants, payments, and rooms.</p>
+                      </div>
+      
+                      <div class="card" style="border-color:#8FBC8F;">
+                            <h3 style="color:#556B2F;">FinOps Dashboard</h3>
+                            <p style="color:#6B8E23;">Interactive analytics dashboard for monitoring revenue.</p>
+                      </div>
+      
+                      <div class="card" style="border-color:#8FBC8F;">
+                            <h3 style="color:#556B2F;">CLI Tools</h3>
+                            <p style="color:#6B8E23;">Utility tools for automating developer workflows.</p>
+                      </div>
+                </div>
+          </div>
+          
+          <div style="margin-top:40px; text-align:center;">
+                <button id="openGameBtn" style="background:#8FBC8F; color:#fff;">Play Color Game</button>
+          </div>
+          
+          <!-- Color Game -->
+          <div class="wrap">
+            <div class="card-calc color-game" role="application" style="background:#E8F5E9;">
+              <span class="close-game" style="color:#2E8B57;">&times;</span>
+              <div class="meta">
+                <div class="title" style="color:#556B2F;">Color Guessing Game</div>
+              </div>
+      
+              <div class="color-display" id="colorDisplay" style="color:#6B8E23;">RGB(?, ?, ?)</div>
+              <div class="color-buttons" id="colorButtons"></div>
+              <p id="gameMessage" style="color:#556B2F;"></p>
+              <button class="btn" id="newGameBtn" style="background:#8FBC8F; color:#fff;">New Game</button>
+            </div>
+          </div>
+      </section>
+      
+      <!-- ABOUT -->
+<section id="about" class="about-section"
+    style="background:linear-gradient(180deg,#0b1020,#141a33); padding:80px 20px;">
+    
+    <div class="about-container fade-in">
+        <h1 class="about-title"
+            style="color:#ffd6f0; text-shadow:0 0 10px rgba(255,214,240,0.7);">
+            About Me
+        </h1>
+
+        <div class="about-content">
+            <div class="about-right">
+
+                <div class="about-card"
+                    style="background:rgba(255,255,255,0.06); color:#e8ecff; box-shadow:0 0 20px rgba(159,168,255,0.2);">
+                    <p>
+                        I am a beginner developer focusing on backend development, databases, IoT hardware, and building smooth
+                        user interfaces. I love creating functional systems, learning new technologies, and turning ideas into
+                        real-world projects.
+                    </p>
+                </div>
+
+                <div class="skills-horizontal">
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0; box-shadow:0 0 12px rgba(159,168,255,0.3);">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fab fa-js-square"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fas fa-database"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git & GitHub</span>
+                    </div>
+                    <div class="skill"
+                        style="background:rgba(159,168,255,0.15); color:#ffd6f0;">
+                        <i class="fas fa-wind"></i>
+                        <span>Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="about-timeline">
+                    <div class="timeline-item">
+                        <h4 style="color:#ffb7d5;">2025 - Present</h4>
+                        <p style="color:#cfd6ff;">
+                            Learning backend development and creating personal projects using Spring Boot, FastAPI, and MariaDB.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 style="color:#ffb7d5;">2023 - 2024</h4>
+                        <p style="color:#cfd6ff;">
+                            Explored IoT hardware projects, building automated systems and smart devices.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<script type="module" src="/bg-anime/script.js"></script>
+
+</body>
+</html>
